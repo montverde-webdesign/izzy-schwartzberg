@@ -1,53 +1,133 @@
-/* ==========================================================
-   My section's styles
-   Every page in this section uses this one file.
+@import url("https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&family=Quicksand:wght@400;700&display=swap");
 
-   Pages in this main folder link to it with:
-       <link rel="stylesheet" href="style.css">
-   Pages inside warm-ups, classwork, and projects use ../ to go up a folder:
-       <link rel="stylesheet" href="../style.css">
+/* ===== My portfolio stylesheet ===== */
+* {
+  box-sizing: border-box;
+}
 
-   We'll write styles here starting Monday.
-   ========================================================== */
 body {
-    font-family: comic sans ms, sans-serif;
-    line-height: 1.6;
-    margin: 0;
-    padding: 0;
-    background-color: #ffe5f1;
-    align-items: left;
-    display: flex;
-    flex-direction: column;
+  margin: 0;
+  font-family: "Quicksand", sans-serif;
+  background-color: #fffdfa;
+  color: #2b2d42;
+  line-height: 1.6;
 }
-h1, h2, h3, h4, h5, h6 {
-    color: #ff69b4;
-    border-bottom: 2px solid #69c8ff;
-    text-shadow: 4px 4px 4px #62c0ff;
-    font-weight: bold;
-}
-p{
-    color: #f13c81;
-    text-shadow: 1px 1px 2px #7aceff;
-}
-ol {
-    color: #bb1b6b;
-    text-shadow: 1px 1px 2px #ff5ab5;
-}
-a {
-    color: #c20469;
-    text-decoration: underline;
-    text-decoration-color: #c20469;
-    text-decoration-style: dotted;
-    text-decoration-thickness: 2px;
-    text-decoration-color: #bd085c;
 
+h1,
+h2,
+h3 {
+  font-family: "M PLUS Rounded 1c", sans-serif;
 }
-a:hover {
-    color: #699eff;
-    text-decoration-color: #0b66cf;
-    text-decoration-style: solid;
-    text-decoration-thickness: 2px;
-    }
-a:link{
-    color: #c20469;
-    }
+
+a {
+  color: #3f475a;
+}
+
+/* ----- Nav bar ----- */
+header {
+  background-color: #ffc2da;
+}
+
+nav {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+nav a {
+  color: #2b2d42;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+/* ----- Portfolio home page ----- */
+
+.hero {
+  background-color: #ffc2da;
+  color: #2b2d42;
+  padding: 48px 32px;
+  border-radius: 16px;
+}
+
+.hello {
+  color: #3f475a;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.hero h1 {
+  color: #2b2d42;
+  font-size: 48px;
+  margin: 8px 0;
+}
+
+.about,
+.featured,
+.all-work {
+  padding: 24px 0;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  border-top: 6px solid #3f475a;
+}
+
+.card a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.work-links {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.work-links a {
+  display: inline-block;
+  border: 2px solid #3f475a;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+}
